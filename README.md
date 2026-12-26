@@ -1,39 +1,35 @@
-DSA Journey
+# DSA-LeetCode
 
-Hi! I'm Taranpreet.
+This repository contains my Data Structures and Algorithms practice using C++ and LeetCode.
 
-This repository contains all the Data Structures and Algorithms problems that I solve while learning DSA using C++.
+I'm currently following the Take U Forward DSA playlist and working on strengthening my problem-solving skills through consistent practice.
 
-Goals
+## Goals
 
-- Solve 300+ DSA problems
-- Master problem-solving
-- Build consistency
-- Prepare for coding interviews
+- Solve 300+ DSA problems.
+- Develop strong problem-solving skills.
+- Understand brute force, better and optimal approaches.
+- Improve my understanding of time and space complexity.
+- Prepare for technical interviews and internships.
 
+## Topics
 
+- Arrays (Currently Learning)
+- Binary Search
+- Strings
+- Linked Lists
+- Stacks and Queues
+- Trees
+- Graphs
+- Dynamic Programming
 
-Topics
+## Progress
 
-- [ ] Arrays
-- [ ] Strings
-- [ ] Linked List
-- [ ] Stack
-- [ ] Queue
-- [ ] Binary Search
-- [ ] Trees
-- [ ] Graphs
-- [ ] Dynamic Programming
+- Language: C++
+- Practice platform: LeetCode
 
+## Approach
 
+I try to solve problems independently before looking at solutions. My focus is on understanding the underlying logic, exploring different approaches and writing efficient code.
 
-Progress
-
-Problems Solved:1
-
-Latest Problem:
-- Two Sum
-
-
-
-Thanks for visiting my repository!
+This repository reflects my learning journey as I continue improving my DSA and problem-solving skills.
